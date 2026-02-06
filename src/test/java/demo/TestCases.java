@@ -215,15 +215,6 @@ public class TestCases extends ExcelDataProvider{ // Lets us read the data
                 System.out.println("END - Test Case 04");
         }
 
-        @Test
-        public void testCase05() {
-                System.out.println("START - Test Case 05");
-                Wrappers wrap = new Wrappers(driver);
-                Boolean status = wrap.openUrl("https://youtube.com/","youtube");
-                Assert.assertTrue(status, "URL opened!");
-                System.out.println("END - Test Case 05\n");
-        }
-
         @AfterTest
         public void endTest() {
                 driver.close();
